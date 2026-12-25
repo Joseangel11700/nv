@@ -1,0 +1,15 @@
+REGALO DE NAVIDAD - INSTRUCCIONES
+
+1. Extrae el archivo ZIP en una carpeta.
+2. Abre la carpeta "regalo_navidad".
+3. Copia tus 5 fotografías dentro de la carpeta "fotos" y nómbralas:
+   foto1.jpg, foto2.jpg, foto3.jpg, foto4.jpg y foto5.jpg
+4. Copia tus 3 videos MP4 dentro de "fotos" y nómbralos:
+   video1.mp4, video2.mp4 y video3.mp4
+5. Abre index.html con Chrome, Edge o cualquier navegador moderno.
+
+IMPORTANTE:
+- Los nombres de los archivos deben coincidir exactamente.
+- Si tus fotos son PNG, cambia .jpg por .png en las rutas correspondientes
+  dentro de index.html.
+- Para personalizar la carta, edita el texto en la sección "Unas palabras para ti".

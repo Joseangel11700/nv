@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mi regalo de Navidad ❤️</title>
+<style>
+:root{--red:#9f1024;--deep:#18070d;--gold:#e8bd68;--cream:#fff0d8}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:#fff;background:radial-gradient(ellipse at top,#4a1020 0,#19070e 55%,#090408 100%);font-family:Georgia,serif;overflow-x:hidden}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:5;overflow:hidden}
+.flake{position:absolute;top:-20px;color:#fff;opacity:.8;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(110vh) rotate(360deg)}}
+section{padding:70px 20px;text-align:center;position:relative}
+.hero{min-height:100svh;display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden}
+.kicker{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2.3rem,8vw,4.8rem);font-weight:normal;margin:12px 0;color:#ffe6d2;text-shadow:0 0 22px #ff7182}
+.subtitle{font-size:clamp(1rem,3vw,1.3rem);max-width:540px;line-height:1.6;color:#f8dce0}
+.gift-wrap{width:min(78vw,330px);height:270px;position:relative;margin:36px auto 24px;cursor:pointer}
+.gift{position:absolute;bottom:0;left:8%;width:84%;height:185px;background:linear-gradient(110deg,#710b1c,#c31d32 48%,#7e0c1d);border:2px solid #e5b75e;box-shadow:0 20px 45px #0009,inset 0 0 25px #ff839044;border-radius:5px}
+.gift:before{content:"";position:absolute;left:42%;height:100%;width:16%;background:linear-gradient(90deg,#b47b31,#ffe3a0,#b47b31)}
+.lid{position:absolute;z-index:2;top:48px;left:3%;width:94%;height:48px;background:linear-gradient(#d22b40,#8d0d20);border:2px solid var(--gold);border-radius:5px;transform-origin:10% 100%;transition:transform 1s,opacity .8s}
+.lid:before{content:"";position:absolute;left:42%;width:16%;height:100%;background:linear-gradient(90deg,#b47b31,#ffe3a0,#b47b31)}
+.bow{position:absolute;z-index:3;top:5px;left:50%;transform:translateX(-50%);width:130px;height:65px}
+.bow:before,.bow:after{content:"";position:absolute;width:60px;height:42px;border:9px solid #e8bd68;border-radius:50% 50% 10% 50%;top:8px}
+.bow:before{right:58px;transform:rotate(25deg)}.bow:after{left:58px;transform:scaleX(-1) rotate(25deg)}
+.bow i{position:absolute;left:55px;top:28px;width:22px;height:22px;border-radius:5px;background:#f6d58d}
+.gift.open .lid{transform:translate(-8px,-100px) rotate(-22deg);opacity:.15}
+.gift.open .bow{transform:translate(-50%,-110px) rotate(-20deg);transition:1s}
+.btn{display:inline-block;border:2px solid #ffd77e;background:linear-gradient(135deg,#d91e39,#850c22);color:white;padding:15px 30px;border-radius:40px;font-size:1.05rem;cursor:pointer;box-shadow:0 0 25px #ff314d66;transition:.2s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 0 35px #ff526d}
+.hidden-content{display:none}
+.hidden-content.show{display:block;animation:appear 1s ease}
+@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}
+.section-title{font-size:clamp(2rem,6vw,3rem);font-weight:normal;color:#ffe0b0;margin:0 0 12px}
+.note{color:#f5cbd2;line-height:1.7;max-width:650px;margin:0 auto 30px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:15px;max-width:950px;margin:30px auto}
+.photo{background:#fff5e8;padding:9px 9px 28px;box-shadow:0 8px 25px #0008;transform:rotate(var(--tilt));transition:.25s}
+.photo:hover{transform:rotate(0) scale(1.04)}
+.photo img{width:100%;aspect-ratio:1/1;object-fit:cover;display:block;background:#e8c9bd}
+.photo span{display:block;color:#6d2431;font-size:.9rem;padding-top:9px}
+.video-frame{max-width:800px;margin:30px auto;border:5px solid #d5a85c;border-radius:14px;overflow:hidden;box-shadow:0 15px 45px #0009;background:#000}
+video{width:100%;display:block;max-height:70vh}
+.letter{max-width:760px;margin:35px auto;padding:clamp(25px,6vw,55px);background:linear-gradient(135deg,#fff0d7,#f3d5ae);color:#54202a;border-radius:5px;box-shadow:0 15px 40px #0008;line-height:1.9;text-align:left;position:relative}
+.letter h3{text-align:center;font-size:2rem;font-weight:normal;margin-top:0}
+.signature{text-align:right;font-style:italic;font-size:1.2rem}
+.final{padding-bottom:100px}
+.big-love{font-size:clamp(3.5rem,15vw,8rem);font-weight:bold;color:#ff6278;text-shadow:0 0 12px #ff254b,0 0 35px #ff254b;letter-spacing:4px}
+footer{color:#e8bd68;padding:20px;text-align:center}
+@media(max-width:480px){section{padding:55px 16px}.gift-wrap{height:235px;transform:scale(.9);margin:22px auto 5px}.gift{height:160px}.lid{top:48px}.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+</style>
+</head>
+<body>
+<div class="snow" id="snow"></div>
+
+<section class="hero">
+  <div class="kicker">Una sorpresa hecha con amor</div>
+  <h1>Para ti, mi amor...</h1>
+  <p class="subtitle">Esta Navidad preparé algo muy especial. Hay recuerdos, palabras y una pequeña sorpresa esperándote. ❤️</p>
+  <div class="gift-wrap" id="giftWrap" aria-label="Caja de regalo">
+    <div class="bow"><i></i></div>
+    <div class="gift" id="gift"><div class="lid"></div></div>
+  </div>
+  <button class="btn" id="openBtn">🎁 Abrir mi regalo</button>
+  <p style="color:#e9c5c9;font-size:.9rem;margin-top:18px">Toca el botón para descubrir tu sorpresa</p>
+</section>
+
+<main class="hidden-content" id="surprise">
+  <section>
+    <h2 class="section-title">Nuestros recuerdos ❤️</h2>
+    <p class="note">Cada fotografía guarda un momento que quiero conservar contigo. Puedes cambiar estas imágenes por sus fotos.</p>
+    <div class="gallery">
+      <!-- Coloca tus 5 fotografías en la carpeta fotos con estos nombres. -->
+      <div class="photo" style="--tilt:-2deg"><img src="fotos/foto1.jpeg" alt="Nuestro recuerdo 1"><span>❤️</span></div>
+      <div class="photo" style="--tilt:2deg"><img src="fotos/foto2.jpeg" alt="Nuestro recuerdo 2"><span>❤️</span></div>
+      <div class="photo" style="--tilt:-1deg"><img src="fotos/foto3.jpeg" alt="Nuestro recuerdo 3"><span> ❤️</span></div>
+      <div class="photo" style="--tilt:3deg"><img src="fotos/foto4.jpeg" alt="Nuestro recuerdo 4"><span>❤️</span></div>
+      <div class="photo" style="--tilt:1deg"><img src="fotos/foto5.jpeg" alt="Nuestro recuerdo 5"><span>❤️</span></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">amor me encanta estar con tigo</h2>
+    
+    <div class="video-frame">
+      <video controls playsinline preload="metadata">
+        <source src="fotos/video1.mp4" type="video/mp4">
+        Tu navegador no puede reproducir este video.
+      </video>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Una cartita </h2>
+    <div class="letter">
+      <h3>Mi amor:</h3>
+      <p>mucgas gracias por ser mi novia amor eres la mejor te amo con toda mi alma.</p>
+      <p> espero que sigamos juntos muchos años mas .</p>
+      <p>Ojalá este pequeñ o regalo te recuerde cuánto te quiero. ❤️</p>
+      <p class="signature">Con todo mi cariño,<br>Te amo mi amor ❤️</p>
+    </div>
+  </section>
+
+  <section class="final">
+    <div style="font-size:2rem">❤️ ✨ ❤️</div>
+    <div class="big-love">TE AMO</div>
+    <p class="subtitle">Feliz Navidad, mi amor. . 🎄</p>
+  </section>
+</main>
+<footer>Hecho especialmente para ti ❤️</footer>
+
+<script>
+const openBtn=document.getElementById('openBtn');
+const gift=document.getElementById('gift');
+const surprise=document.getElementById('surprise');
+openBtn.addEventListener('click',()=>{
+  gift.classList.add('open');
+  openBtn.disabled=true;
+  openBtn.textContent='❤️ Tu sorpresa está lista';
+  setTimeout(()=>{
+    surprise.classList.add('show');
+    surprise.scrollIntoView({behavior:'smooth'});
+  },850);
+});
+const snow=document.getElementById('snow');
+for(let i=0;i<55;i++){
+  const f=document.createElement('span');
+  f.className='flake';f.textContent='❄';
+  f.style.left=Math.random()*100+'%';
+  f.style.fontSize=(8+Math.random()*13)+'px';
+  f.style.animationDuration=(6+Math.random()*10)+'s';
+  f.style.animationDelay=(-Math.random()*14)+'s';
+  snow.appendChild(f);
+}
+</script>
+</body>
+</html>
